@@ -1,0 +1,1 @@
+Generated from [`docs/wiki/`](https://github.com/DikshitRJ/arkivector/tree/main/docs/wiki) on every push to `main` and also published at [arkivector.dikshitrj.in/docs](https://arkivector.dikshitrj.in/docs). Edit the files in the repository, not here.
