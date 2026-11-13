@@ -9,7 +9,7 @@ echo '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' >> .npmrc   # a refer
 npm install @dikshitrj/arkivector
 ```
 
-The package is published to GitHub Packages, which needs a token (classic, `read:packages`) even for public packages. Without a token, install the tarball attached to each [release](https://github.com/DikshitRJ/arkivector/releases): `npm install https://github.com/DikshitRJ/arkivector/releases/download/v1.1.0/arkivector-node-1.1.0.tgz`.
+The package is published to GitHub Packages, which needs a token (classic, `read:packages`) even for public packages. Without a token, install the tarball attached to each [release](https://github.com/DikshitRJ/arkivector/releases): `npm install https://github.com/DikshitRJ/arkivector/releases/download/v1.2.0/arkivector-node-1.2.0.tgz`.
 
 You need a running daemon ([Installation](Install)). The client finds it through `ARKIVECTOR_URL` (default `http://127.0.0.1:8080`).
 
@@ -49,7 +49,7 @@ for (const hit of res.hits) console.log(hit.id, hit.distance.toFixed(4), hit.doc
 | :--- | :--- |
 | [Client](Node.js-Client) | Options, health, version, capabilities |
 | [Collections](Node.js-Collections) | Create, list, get, follow, delete |
-| [Writing](Node.js-Writing) | Upsert, extend, delete, prepare |
+| [Writing](Node.js-Writing) | Upsert, extend, delete, signing with your own wallet (prepare, submit, upsertSigned) |
 | [Searching](Node.js-Searching) | Search options, HNSW knobs, batch search |
 | [Reading](Node.js-Reading) | Get, count, scroll |
 | [Filters](Node.js-Filters) | The `F` builder and `where` strings |

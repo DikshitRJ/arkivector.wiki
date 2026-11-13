@@ -36,6 +36,7 @@ export AV=http://127.0.0.1:8080
 | POST | `/v1/collections/{name}/entities:delete` | [Delete and extend](API-Entities-Delete-Extend) |
 | POST | `/v1/collections/{name}/entities:extend` | [Delete and extend](API-Entities-Delete-Extend) |
 | POST | `/v1/collections/{name}/entities:prepare` | [Prepare](API-Entities-Prepare) |
+| POST | `/v1/collections/{name}/entities:submit` | [Submit](API-Entities-Submit) |
 | POST | `/v1/collections/{name}/search` | [Search](API-Search) |
 | POST | `/v1/collections/{name}/search:batch` | [Batch search](API-Search-Batch) |
 | POST | `/v1/collections/{name}/scroll` | [Scroll](API-Scroll) |
@@ -47,7 +48,7 @@ Shared request pieces: [Filters](API-Filters), [Vectors](API-Vectors), [Consiste
 
 ## Capabilities
 
-`GET /v1/version` lists what this daemon supports (`capabilities`). Writes need a signer (`writes_enabled: true`); a feature that is absent returns `501 not_implemented`. The SDKs check capabilities before calling.
+`GET /v1/version` lists what this daemon supports (`capabilities`). Managed writes need a daemon signer (`writes_enabled: true`); writes signed by your own wallet ([prepare](API-Entities-Prepare) + [submit](API-Entities-Submit)) don't. A feature that is absent returns `501 not_implemented`. The SDKs check capabilities before calling.
 
 ## Machine-readable contract
 

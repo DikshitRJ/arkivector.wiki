@@ -4,6 +4,7 @@ API-Count.md
 API-Entities-Delete-Extend.md
 API-Entities-Get.md
 API-Entities-Prepare.md
+API-Entities-Submit.md
 API-Entities-Upsert.md
 API-Errors.md
 API-Filters.md
@@ -27,6 +28,7 @@ Development.md
 Getting-Started-Concepts.md
 Getting-Started-Configuration.md
 Getting-Started-Quickstart.md
+Getting-Started-Signing.md
 Home.md
 Install.md
 MCP-Server.md

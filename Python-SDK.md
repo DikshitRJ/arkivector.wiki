@@ -43,7 +43,7 @@ for hit in res.hits:
 | :--- | :--- |
 | [Client](Python-Client) | Constructor options, health, version, capabilities |
 | [Collections](Python-Collections) | Create, list, get, follow, delete |
-| [Writing](Python-Writing) | Upsert, extend, delete, prepare |
+| [Writing](Python-Writing) | Upsert, extend, delete, signing with your own wallet (prepare, submit, upsert_signed) |
 | [Searching](Python-Searching) | Search options, HNSW knobs, batch search |
 | [Reading](Python-Reading) | Get, count, scroll |
 | [Filters](Python-Filters) | The `F` builder and `where` strings |

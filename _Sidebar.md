@@ -6,6 +6,7 @@
   - [Quick start](Getting-Started-Quickstart)
   - [Concepts](Getting-Started-Concepts)
   - [Configuration](Getting-Started-Configuration)
+  - [Signing writes](Getting-Started-Signing)
 - **REST API**
   - [Overview](API)
   - [Health and version](API-Health)
@@ -14,6 +15,7 @@
   - [Get an entity](API-Entities-Get)
   - [Delete and extend](API-Entities-Delete-Extend)
   - [Prepare (own wallet)](API-Entities-Prepare)
+  - [Submit (own wallet)](API-Entities-Submit)
   - [Search](API-Search)
   - [Batch search](API-Search-Batch)
   - [Scroll](API-Scroll)
